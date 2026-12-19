@@ -1,0 +1,31 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Scratch / temporary files
+scratch/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Compiled C artifacts (rebuild with c_structs/build.bat, build.sh, or make)
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.dylib
